@@ -1,0 +1,20 @@
+[
+  { "stage": "CSP-J 线性表与队列", "id": "P1996", "title": "约瑟夫问题", "diff": "普及-", "focus": "队列模拟经典教学题" },
+  { "stage": "CSP-J 线性表与队列", "id": "P1160", "title": "队列安排", "diff": "普及-", "focus": "双向链表数组模拟（NOI 5级）" },
+  { "stage": "CSP-J 图与树基础", "id": "P5318", "title": "【深基18.例3】查找文献", "diff": "普及-", "focus": "图的邻接表存储与 DFS/BFS 遍历" },
+  { "stage": "CSP-J 图与树基础", "id": "P1305", "title": "新二叉树", "diff": "普及-", "focus": "二叉树表示与前序遍历" },
+  { "stage": "CSP-J 图与树基础", "id": "P1030", "title": "[NOIP2001 普及组] 求先序排列", "diff": "普及-", "focus": "中序+后序递归还原前序（普及组真题）" },
+  { "stage": "CSP-J 图与树基础", "id": "P1113", "title": "杂务", "diff": "普及-", "focus": "拓扑排序与入度队列入门" },
+  { "stage": "CSP-J 二分与查找", "id": "P1102", "title": "A-B 数对", "diff": "普及-", "focus": "排序+二分(lower/upper_bound)或哈希计数" },
+  { "stage": "CSP-J 二分与查找", "id": "P2678", "title": "[NOIP2015 提高组] 跳石头", "diff": "普及/提高-", "focus": "二分答案进阶（最小值最大经典母题）" },
+  { "stage": "CSP-J 搜索进阶", "id": "P1135", "title": "奇怪的电梯", "diff": "普及-", "focus": "一维状态 BFS 最短路" },
+  { "stage": "CSP-J 搜索进阶", "id": "P1162", "title": "填涂颜色", "diff": "普及-", "focus": "网格连通块 Flood Fill 外圈染色" },
+  { "stage": "CSP-J 搜索进阶", "id": "P1219", "title": "[USACO1.5] 八皇后 Checker Challenge", "diff": "普及/提高-", "focus": "DFS 回溯与对角线标记剪枝" },
+  { "stage": "CSP-J 普及组 DP 真题", "id": "P1002", "title": "[NOIP2002 普及组] 过河卒", "diff": "普及-", "focus": "二维网格路径计数 DP + 马控制点 + long long" },
+  { "stage": "CSP-J 普及组 DP 真题", "id": "P1049", "title": "[NOIP2001 普及组] 装箱问题", "diff": "普及-", "focus": "0/1 背包最小剩余体积变式" },
+  { "stage": "CSP-J 普及组 DP 真题", "id": "P1077", "title": "[NOIP2012 普及组] 摆花", "diff": "普及/提高-", "focus": "方案数计数 DP + 取模（普及组压轴真题）" },
+  { "stage": "CSP-J 数论基础", "id": "P1029", "title": "[NOIP2001 普及组] 最大公约数和最小公倍数问题", "diff": "普及-", "focus": "gcd / lcm 与因数枚举" },
+  { "stage": "CSP-J 历年真题实战", "id": "P7072", "title": "[CSP-J2020] 直播获奖", "diff": "普及-", "focus": "值域桶计数 O(600n) 破局" },
+  { "stage": "CSP-J 历年真题实战", "id": "P5661", "title": "[CSP-J2019] 公交换乘", "diff": "普及-", "focus": "队列/窗口模拟优惠券过期" },
+  { "stage": "CSP-J 历年真题实战", "id": "P9749", "title": "[CSP-J 2023] 公路", "diff": "普及-", "focus": "贪心前缀最低油价 + 向上取整防溢出" }
+]

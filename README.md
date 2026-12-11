@@ -1,0 +1,43 @@
+# AI Skills
+
+个人自建与维护的 AI Agent Skills 仓库，按 `skills/<skill-name>/` 分目录存放，支持换机一键同步迁移（兼容 Antigravity 全局 `~/.gemini/config/skills/` 与标准 Agent Skills 目录结构）。
+
+## 目录结构
+
+```text
+skills/
+└── luogu-notes/          # 洛谷 CSP-J 刷题出题（零剧透）、C++ Review 与 luogu-notes 复盘同步流水线
+    ├── SKILL.md
+    ├── references/
+    │   ├── curriculum.json
+    │   └── schema.md
+    └── scripts/
+        └── inventory.js
+```
+
+## 已收录 Skills
+
+| Skill | 目录 | 说明 |
+| :--- | :--- | :--- |
+| `luogu-notes` | [`skills/luogu-notes/`](./skills/luogu-notes/SKILL.md) | 洛谷 CSP-J 零剧透出题、C++ 代码 Review、`luogu-notes` 模块化同步、一键自检与 Gitee 推送流水线 |
+
+## 换机一键迁移
+
+### Windows (PowerShell)
+
+```powershell
+git clone https://github.com/Tobecoder/skills.git
+$target = "$HOME\.gemini\config\skills"
+New-Item -ItemType Directory -Force -Path $target | Out-Null
+Copy-Item -Path ".\skills\skills\*" -Destination $target -Recurse -Force
+```
+
+> 若新机器上 `luogu-notes` 仓库目录不是默认的 `D:\song\project\noi\xino-c\luogu-notes`，设置环境变量 `LUOGU_NOTES_DIR` 指向实际路径即可。
+
+### macOS / Linux
+
+```bash
+git clone https://github.com/Tobecoder/skills.git
+mkdir -p ~/.gemini/config/skills
+cp -R ./skills/skills/* ~/.gemini/config/skills/
+```
