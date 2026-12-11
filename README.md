@@ -6,13 +6,17 @@
 
 ```text
 skills/
-└── luogu-notes/          # 洛谷 CSP-J 刷题出题（零剧透）、C++ Review 与 luogu-notes 复盘同步流水线
+├── luogu-notes/          # 洛谷 CSP-J 刷题出题（零剧透）、C++ Review 与 luogu-notes 复盘同步流水线
+│   ├── SKILL.md
+│   ├── references/
+│   │   ├── curriculum.json
+│   │   └── schema.md
+│   └── scripts/
+│       └── inventory.js
+└── wechat-viral-washer/  # 微信公众号多图情感爆文洗稿与高仿真配图流水线
     ├── SKILL.md
-    ├── references/
-    │   ├── curriculum.json
-    │   └── schema.md
+    ├── assets/xhs_emojis/
     └── scripts/
-        └── inventory.js
 ```
 
 ## 已收录 Skills
@@ -20,6 +24,7 @@ skills/
 | Skill | 目录 | 说明 |
 | :--- | :--- | :--- |
 | `luogu-notes` | [`skills/luogu-notes/`](./skills/luogu-notes/SKILL.md) | 洛谷 CSP-J 零剧透出题、C++ 代码 Review、`luogu-notes` 模块化同步、一键自检与 Gitee 推送流水线 |
+| `wechat-viral-washer` | [`skills/wechat-viral-washer/`](./skills/wechat-viral-washer/SKILL.md) | 微信公众号多图情感/家庭伦理爆文全自动洗稿、黑底转纯净白底与高仿真微信/小红书评论配图流水线 |
 
 ## 换机一键迁移
 
