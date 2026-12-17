@@ -35,7 +35,7 @@ description: 洛谷 C++ 刷题出题（零剧透）、代码 Review 与 luogu-no
 1. 运行一次 `inventory.js`：脚本会自动对比已刷题库与 [`references/curriculum.json`](./references/curriculum.json)，直接输出 `NEXT_UP` 候选列表（无需读取历史数据文件）。
 2. 默认取 `NEXT_UP` 队首第 1 题；若用户指定了专题（如“出个 DP / 图论”），按 `references/curriculum.json` 筛选对应未做题；若 `NEXT_UP` 剩 0 题（当前规划表全部刷完），结合 `inventory.js` 中的已刷题号与专题薄弱项，**自动向 `references/curriculum.json` 续写下一阶段 15~20 道纯 CSP-J / NOIP 普及组真题或大纲 1~5 级题**（去重；除非用户明确切到 CSP-S），再零剧透出新队首第 1 题。
 3. **零剧透出题格式**：
-   - 只给：第 N 题序号、洛谷链接（`https://www.luogu.com.cn/problem/<ID>`）、难度、以及 2~3 条**不泄露具体算法/数据结构/状态方程**的审题热身提醒（如看清数据范围、估算复杂度与内存、留意极端边界与 `freopen`）；
+   - 只给：第 N 题序号、洛谷链接（`https://www.luogu.com.cn/problem/<ID>`）、难度、以及 2~3 条**不泄露具体算法/数据结构/状态方程**的审题热身提醒（如看清数据范围、估算复杂度与内存、留意极端边界）；
    - **严禁**把 `curriculum.json` 中的 `focus` 字段或解法提示透给用户（直到用户交代码或主动询问思路）。
 
 ---
@@ -49,7 +49,7 @@ description: 洛谷 C++ 刷题出题（零剧透）、代码 Review 与 luogu-no
    - 中间运算溢出（`int * int`、`int + int` 赋给 `long long`、隐式窄化、复合赋值 `*= x % p` 漏模、运算符优先级）；
    - 内存预算（`vector<bool>` 1 bit/格 vs `bool/char` 1B vs `int` 4B vs `long long` 8B；大 `vector` `reserve()` 防扩容拷贝）。
 3. **C++ 专有坑 & Java 反差**：悬空引用、迭代器失效、`priority_queue` 默认大根堆、`pop()` 无返回值、`greater` 需 `<functional>`、`size()` 无符号下溢。
-4. **交题规范**：本地 `freopen` 需注释或包 `#ifndef ONLINE_JUDGE`；大输入输出开 `ios::sync_with_stdio(false); cin.tie(nullptr);` 并用 `'\n'`。
+4. **交题规范**：大输入输出开 `ios::sync_with_stdio(false); cin.tie(nullptr);` 并用 `'\n'`。**忽略本地 `freopen`**：用户本地调试习惯保留 `freopen(...)` 并在提交前自行处理，Review 时不再把 `freopen` 未注释/未包 `#ifndef ONLINE_JUDGE` 当作问题，也不要写入笔记 `issues`。
 
 **输出结构**：先给明确结论（能否 AC），再按「高危必改 → 隐藏隐患 → 风格/常数微调」分条指出，并附一份精简无坑 OI 标程参考。
 
