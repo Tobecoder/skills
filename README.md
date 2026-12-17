@@ -32,6 +32,11 @@ skills/
 │   │   └── wechat-quirks.md
 │   └── scripts/
 │       └── render_wechat_html.py
+├── wechat-hot-comment/         # 微信公众号热搜评论原创写作助手（筛热点、核事实、真人访谈、去 AI 味并交接排版）
+│   ├── SKILL.md
+│   └── references/
+│       ├── author-voice.md
+│       └── originality-checklist.md
 └── wechat-viral-washer/        # 微信公众号多图情感爆文洗稿与高仿真配图流水线
     ├── SKILL.md
     ├── assets/xhs_emojis/
@@ -46,6 +51,7 @@ skills/
 | `chinese-story-text-cards` | [`skills/chinese-story-text-cards/`](./skills/chinese-story-text-cards/SKILL.md) | 将已分段的中文故事原文制作成手绘图文卡片，支持分格对话漫画、声明水印、单卡修改与成品结构校验 |
 | `luogu-notes` | [`skills/luogu-notes/`](./skills/luogu-notes/SKILL.md) | 洛谷 CSP-J 零剧透出题、C++ 代码 Review、`luogu-notes` 模块化同步、一键自检与 Gitee 推送流水线 |
 | `wechat-formatter` | [`skills/wechat-formatter/`](./skills/wechat-formatter/SKILL.md) | 微信公众号图文排版与一键复制生成，支持 3 套配色、移动端短段与深色模式适配、自动按每段 ≥300 纯字放置流量主广告位及防源码乱码校验 |
+| `wechat-hot-comment` | [`skills/wechat-hot-comment/`](./skills/wechat-hot-comment/SKILL.md) | 微信公众号热搜评论原创写作助手，支持高冲突热搜筛选、事实时间线核查、真人观点访谈、推荐流成稿、去 AI 味校准并交接 `wechat-formatter` 排版 |
 | `wechat-viral-washer` | [`skills/wechat-viral-washer/`](./skills/wechat-viral-washer/SKILL.md) | 微信公众号多图情感/家庭伦理爆文全自动洗稿、黑底转纯净白底与高仿真微信/小红书评论配图流水线 |
 
 ## 换机一键迁移
