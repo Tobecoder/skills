@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chinese Comic Story Cards"
+  short_description: "Turn Chinese narration into ordered 3:4 hand-drawn story cards"
+  default_prompt: "Use $chinese-comic-story-cards to turn this Chinese narration into a concise, ordered set of standalone 3:4 hand-drawn comic story cards."

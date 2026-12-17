@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文故事图文卡片"
+  short_description: "按分段原文制作手绘图文或分格对话漫画，保持人物一致并交付配套文档"
+  default_prompt: "使用 $chinese-story-text-cards，把下面的分段文案制作成一套图文卡片，并交付四份00前缀的配套文档。"
